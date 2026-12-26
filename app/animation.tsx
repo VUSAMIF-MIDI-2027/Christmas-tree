@@ -113,15 +113,19 @@ export function Animation({ en, children }: { en: boolean; children: ReactNode }
             title={toggleLabel + (en ? " (Space)" : " (Tarpas)")}
             onClick={() => controls.current?.toggle()}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              {isPaused ? <path d="M6 4a1 1 0 0 1 1.5-.86l13 8a1 1 0 0 1 0 1.72l-13 8A1 1 0 0 1 6 20Z" /> :
-                <><rect x="5.5" y="4" width="4.5" height="16" rx="1"/><rect x="14" y="4" width="4.5" height="16" rx="1"/></>}
+              {isPaused ?
+                <path d="M6 4a1 1 0 0 1 1.5-.86l13 8a1 1 0 0 1 0 1.72l-13 8A1 1 0 0 1 6 20Z" /> :
+                <>
+                  <rect x="5.5" y="4" width="4.5" height="16" rx="1" />
+                  <rect x="14" y="4" width="4.5" height="16" rx="1" />
+                </>}
             </svg>
           </button>
           <button type="button" aria-label={restartLabel} aria-keyshortcuts="R"
             title={restartLabel + " (R)"} onClick={() => controls.current?.restart()}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
               strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M3 4v6h6M3 10a9 9 0 1 1 2.3 8.1"/>
+              <path d="M3 4v6h6M3 10a9 9 0 1 1 2.3 8.1" />
             </svg>
           </button>
         </div>
